@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hello, My name is Keelan Hough
 
-<!--
-**keelan-hough/Keelan-Hough** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Studying Sound Engineering & Audio Technology**
+University of Huddersfield|(https://www.linkedin.com/in/keelan-hough/)|https://linktr.ee/keelanhough
+---
+
+
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🔭 I’m currently working on a Feedback Delay Network (FDN) Reverb for the Electrosmith Daisy Seed
+- 🌱 I’m currently learning audio electronics, looking to expand the knowledge I have.]
+
+Reach me via:
+- Email : keelanhough@gmail.com
+- LinkedIn : see link above
+
+  
+- Pronouns: He/Him
+- I also produce Dnb & Jungle : https://keelan-music.bandcamp.com
 -->
